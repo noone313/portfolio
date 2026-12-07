@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141126"/><stop offset="1" stop-color="#0a0913"/>
+    </linearGradient>
+    <linearGradient id="mrim" x1="20" y1="10" x2="236" y2="248" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9AFFF"/><stop offset="1" stop-color="#3EE0C6"/>
+    </linearGradient>
+    <linearGradient id="mmark" x1="76" y1="88" x2="180" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4BBFF"/><stop offset="1" stop-color="#7C6BF5"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="250" height="250" rx="58" fill="url(#mbg)"/>
+  <rect x="3" y="3" width="250" height="250" rx="58" fill="none" stroke="url(#mrim)" stroke-width="3" opacity=".85"/>
+  <rect x="20" y="16" width="216" height="96" rx="44" fill="#ffffff" opacity=".035"/>
+  <path d="M100 104V88a28 28 0 0 1 56 0v16" stroke="url(#mmark)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M76 104h104l-9 82a20 20 0 0 1-20 18h-46a20 20 0 0 1-20-18l-9-82z" fill="url(#mmark)"/>
+  <circle cx="113" cy="134" r="5.5" fill="#0a0913"/>
+  <circle cx="143" cy="134" r="5.5" fill="#0a0913"/>
+  <path d="M112 150c0 11 7.2 19 16 19s16-8 16-19" stroke="#0a0913" stroke-width="9" stroke-linecap="round" fill="none"/>
+</svg>

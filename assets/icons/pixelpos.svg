@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d1620"/><stop offset="1" stop-color="#0a0913"/>
+    </linearGradient>
+    <linearGradient id="prim" x1="20" y1="10" x2="236" y2="248" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3EE0C6"/><stop offset="1" stop-color="#8B7CFF"/>
+    </linearGradient>
+    <linearGradient id="pmark" x1="76" y1="52" x2="180" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FF0DC"/><stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="250" height="250" rx="58" fill="url(#pbg)"/>
+  <rect x="3" y="3" width="250" height="250" rx="58" fill="none" stroke="url(#prim)" stroke-width="3" opacity=".85"/>
+  <rect x="20" y="16" width="216" height="96" rx="44" fill="#ffffff" opacity=".035"/>
+  <path d="M76 52h104v128l-13 10-13-10-13 10-13-10-13 10-13-10-13 10-12-10V52z" fill="url(#pmark)"/>
+  <rect x="96" y="82" width="64" height="11" rx="5.5" fill="#0a0913"/>
+  <rect x="96" y="104" width="44" height="11" rx="5.5" fill="#0a0913"/>
+  <rect x="96" y="146" width="15" height="15" rx="3" fill="#0a0913"/>
+  <rect x="117" y="134" width="15" height="15" rx="3" fill="#0a0913"/>
+  <rect x="138" y="122" width="15" height="15" rx="3" fill="#0a0913"/>
+</svg>

@@ -941,16 +941,25 @@ html[lang="en"] .pcard-desc { line-height: 1.65; }
 
 .pcard:hover .logo-tile { transform: translateY(-3px); }
 
-.logo-tile--madar {
+.logo-tile--app {
   padding: 0;
   border: 0;
   background: transparent;
-  border-radius: 24px;
+  border-radius: 26px;
   overflow: hidden;
-  box-shadow: 0 20px 50px rgba(139, 124, 255, 0.3);
 }
 
-.cover--madar .logo-tile--madar img { object-fit: cover; }
+.logo-tile--app img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cover--madar .logo-tile--app { box-shadow: 0 20px 50px rgba(139, 124, 255, 0.3); }
+.cover--shop .logo-tile--app { box-shadow: 0 20px 50px rgba(139, 124, 255, 0.25); }
+.cover--auction .logo-tile--app { box-shadow: 0 20px 50px rgba(255, 184, 77, 0.22); }
+.cover--wall .logo-tile--app { box-shadow: 0 20px 50px rgba(139, 124, 255, 0.25); }
+.cover--pos .logo-tile--app { box-shadow: 0 20px 50px rgba(62, 224, 198, 0.22); }
 
 /* ============ Archive ============ */
 
