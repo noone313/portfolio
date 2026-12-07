@@ -845,8 +845,11 @@ html[lang="en"] .pcard-desc { line-height: 1.65; }
 .cover { position: absolute; inset: 0; }
 
 .cover--velo {
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
   background:
     radial-gradient(90% 110% at 78% 8%, rgba(225, 29, 72, 0.4), transparent 58%),
     radial-gradient(80% 90% at 12% 92%, rgba(139, 124, 255, 0.22), transparent 60%),
@@ -869,60 +872,85 @@ html[lang="en"] .pcard-desc { line-height: 1.65; }
 
 .velo-tile img { width: 100%; height: 100%; object-fit: contain; border-radius: 12px; }
 
-.velo-pill {
-  position: absolute;
-  bottom: 18px;
-  inset-inline-end: 18px;
-  display: inline-flex;
+.logo-word {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  padding-inline-start: 0.32em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.cover--logo {
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 2px;
-  height: 34px;
-  padding-inline: 14px;
-  border-radius: 999px;
+  justify-content: center;
+  gap: 16px;
+}
+
+.cover--wall {
+  background:
+    radial-gradient(100% 120% at 78% 6%, rgba(62, 224, 198, 0.16), transparent 55%),
+    radial-gradient(90% 110% at 14% 96%, rgba(139, 124, 255, 0.28), transparent 60%),
+    linear-gradient(150deg, #0c0b18, #0a0a12 70%);
+}
+
+.cover--shop {
+  background:
+    radial-gradient(100% 120% at 80% 0%, rgba(139, 124, 255, 0.28), transparent 58%),
+    radial-gradient(90% 100% at 10% 100%, rgba(62, 224, 198, 0.12), transparent 55%),
+    linear-gradient(150deg, #0e0c1c, #0a0a12 70%);
+}
+
+.cover--auction {
+  background:
+    radial-gradient(100% 120% at 78% 4%, rgba(255, 196, 107, 0.16), transparent 55%),
+    radial-gradient(90% 110% at 12% 98%, rgba(139, 124, 255, 0.18), transparent 60%),
+    linear-gradient(150deg, #171008, #0a0a12 70%);
+}
+
+.cover--pos {
+  background:
+    radial-gradient(100% 120% at 78% 4%, rgba(62, 224, 198, 0.2), transparent 55%),
+    radial-gradient(90% 110% at 12% 98%, rgba(139, 124, 255, 0.2), transparent 60%),
+    linear-gradient(150deg, #0a1112, #0a0a12 70%);
+}
+
+.cover--madar {
+  background:
+    radial-gradient(90% 110% at 50% 32%, rgba(139, 124, 255, 0.26), transparent 65%),
+    linear-gradient(160deg, #0d0b1a, #0a0a12 75%);
+}
+
+.logo-tile {
+  display: grid;
+  place-items: center;
+  width: 116px;
+  height: 116px;
+  padding: 14px;
+  border-radius: 28px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
   border: 1px solid var(--border-strong);
-  background: rgba(13, 12, 23, 0.72);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  color: #ffd7de;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+  transition: transform 0.3s var(--ease);
 }
 
-.cover--wall svg,
-.cover--shop svg,
-.cover--auction svg,
-.cover--pos svg { display: block; }
+.logo-tile img { width: 100%; height: 100%; object-fit: contain; }
 
-.cover--shot img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.5s var(--ease);
+.pcard:hover .logo-tile { transform: translateY(-3px); }
+
+.logo-tile--madar {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(139, 124, 255, 0.3);
 }
 
-.pcard:hover .cover--shot img { transform: scale(1.035); }
-
-.cover--shot::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(7, 7, 13, 0.72), transparent 55%);
-}
-
-.cover-brand {
-  position: absolute;
-  bottom: 16px;
-  inset-inline-start: 18px;
-  z-index: 1;
-  font-family: var(--font-ar);
-  font-weight: 600;
-  font-size: 13px;
-  color: var(--text);
-  padding: 5px 12px;
-  border-radius: 999px;
-  border: 1px solid var(--border-strong);
-  background: rgba(9, 9, 16, 0.55);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-}
+.cover--madar .logo-tile--madar img { object-fit: cover; }
 
 /* ============ Archive ============ */
 
