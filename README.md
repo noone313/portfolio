@@ -12,7 +12,8 @@
 - تصميم داكن متجاوب مع إتاحة كاملة (تباين، تركيز، تقليل الحركة)
 - قسم قدرات مبني على أدلة من المشاريع
 - المشروع المميز: نور السفانا مع معرض 5 لقطات من الموقع الحي
-- 7 مشاريع مميزة + أرشيف مختار + مهارات + تواصل واتساب
+- 8 مشاريع مميزة + أرشيف مختار + مهارات + تواصل واتساب
+- باكند متجر موزّع (خمس خدمات) مع موقع توثيق تفاعلي ونتائج حمل حقيقية
 
 ## 📂 البنية
 
@@ -32,7 +33,7 @@ GitHub Pages من فرع main مباشرة — أي push يحدّث الموقع
 
 ## English
 
-A bilingual (AR/EN), recruiter-focused portfolio built with hand-written HTML/CSS/JS: capabilities section, seven featured projects, a live-screenshot gallery of the Noor Al-Safana flagship, WhatsApp CTAs and full RTL support.
+A bilingual (AR/EN), recruiter-focused portfolio built with hand-written HTML/CSS/JS: capabilities section, eight featured projects, a live-screenshot gallery of the Noor Al-Safana flagship, WhatsApp CTAs and full RTL support.
 
 ---
 

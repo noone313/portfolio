@@ -918,6 +918,13 @@ html[lang="en"] .pcard-desc { line-height: 1.65; }
     linear-gradient(150deg, #0a1112, #0a0a12 70%);
 }
 
+.cover--storefront {
+  background:
+    radial-gradient(100% 120% at 78% 4%, rgba(255, 229, 0, 0.16), transparent 55%),
+    radial-gradient(90% 110% at 12% 98%, rgba(255, 107, 0, 0.16), transparent 60%),
+    linear-gradient(150deg, #171208, #0a0a12 70%);
+}
+
 .cover--madar {
   background:
     radial-gradient(90% 110% at 50% 32%, rgba(139, 124, 255, 0.26), transparent 65%),
@@ -960,6 +967,7 @@ html[lang="en"] .pcard-desc { line-height: 1.65; }
 .cover--auction .logo-tile--app { box-shadow: 0 20px 50px rgba(255, 184, 77, 0.22); }
 .cover--wall .logo-tile--app { box-shadow: 0 20px 50px rgba(139, 124, 255, 0.25); }
 .cover--pos .logo-tile--app { box-shadow: 0 20px 50px rgba(62, 224, 198, 0.22); }
+.cover--storefront .logo-tile--app { box-shadow: 0 20px 50px rgba(255, 229, 0, 0.24); }
 
 /* ============ Archive ============ */
 
